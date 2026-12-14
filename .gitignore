@@ -1,0 +1,27 @@
+﻿# Datasets
+dataset/
+
+# Model weights and exported models
+models/
+*.onnx
+*.safetensors
+*.npz
+
+# Generated detection results
+combined_results/
+detection_results/
+grounding_results_new/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE and system files
+.vscode/
+.DS_Store
+Thumbs.db

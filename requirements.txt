@@ -1,0 +1,7 @@
+﻿torch
+torchvision
+transformers
+numpy
+opencv-python
+Pillow
+openvino
